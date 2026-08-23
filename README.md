@@ -46,6 +46,7 @@ Every release in the series follows the same discipline:
 | 11 | **[carrier-r-flip](https://github.com/ycmath/carrier-r-flip)** (capstone) | The R-flip: one degree-one, 2-primary obstruction with three faces — the receptor trichotomy (carry ≠ dec, witness P), Theorem 0 (cohomological minimality) assembled from the published companions, and the Isaksen degree-two contrast. Lean: 30 theorems, all axiom-free | [10.5281/zenodo.21870654](https://doi.org/10.5281/zenodo.21870654) |
 | 12 | [gamma-tower-split-positive](https://github.com/ycmath/gamma-tower-split-positive) | The carrier's internal 2-adic tower is split-positive: route-forcing (no uniserial length-3 module over 𝔽₂[V₄]), the all-m closed-form ladder, the η class, levelwise obstruction values without a persistent class | [10.5281/zenodo.21871946](https://doi.org/10.5281/zenodo.21871946) |
 | 13 | [flat-clone-counting-corrected](https://github.com/ycmath/flat-clone-counting-corrected) | Corrections and the per-signature theory: the even-carrier routing law proved for every k and n (∏_b (2b)^(S(n,b)·2^(n−b))); per-signature values 2q+1 (k=1), 5^q (k=2, Lean, axioms [propext, Classical.choice, Quot.sound]), 2k+1 (q=1); the multiplicative assembly refuted by finite witnesses (joint 21 < 25, fibers 5,5,5,3,3; the k≥2 even-part determination witness) | [10.5281/zenodo.21887403](https://doi.org/10.5281/zenodo.21887403) |
+| 14 | [onehot-assembly-dichotomy](https://github.com/ycmath/onehot-assembly-dichotomy) | The covering one-hot law proved for every k and n: any two gaps whose e-blocks cover [n] carry at least one routing datum e (W′ two-point invariant, 4k+7 elements); the k=1, n=3 deficit fully explained (no second mechanism); the k=2 witness joint counts closed exactly by a guarded global construction (overlap 15,625 = 125², disjoint 5,625) — the assembly dichotomy exact; exact ⊤-guards for covering gaps impossible | [10.5281/zenodo.22069704](https://doi.org/10.5281/zenodo.22069704) |
 
 ## How the releases fit together
 
@@ -63,6 +64,7 @@ graph TD
     RF["11. the carrier R-flip — CAPSTONE<br/>(trichotomy + Theorem 0)"]
     GT["12. gamma tower split-positive<br/>(levelwise values, no persistent class)"]
     FC["13. flat clone counting corrected<br/>(even routing law all k; assembly refuted)"]
+    OH["14. one-hot law + assembly dichotomy<br/>(covering law all k, n; witness closed exact)"]
 
     W1 -->|"Paper II builds on the<br/>resolved-block theorem"| W2
     W1 -->|"scope note discharged"| CT
@@ -84,6 +86,7 @@ graph TD
     QN -->|"the tower object + ladder"| GT
     CR -->|"k = 1 case of the even law"| FC
     OF -->|"per-signature program;<br/>the sect. 8 regime corrected,<br/>equal-fiber refuted"| FC
+    FC -->|"the deficit's candidate coupling law<br/>proved (covering form);<br/>witness joints upgraded to exact"| OH
 ```
 
 The Lean developments are shared where the mathematics is: the coatom
@@ -100,15 +103,20 @@ Stated precisely in the individual papers; headline items:
   (n ≥ 4) — release 13 corrects the signature-isolation regime that
   was anticipated at this boundary;
 - the exact odd-carrier restriction totals for n ≥ 3 (release 13 proves
-  no product-over-cells formula can give them; upper and lower bounds
-  are in print — e.g. the k = 1, n = 3 total lies in [16, 45,360]);
-- the per-signature values for k ≥ 3, q ≥ 2 (the 7^q conjecture), and
-  the joint/cross-cell theory of the odd carrier.
+  no product-over-cells formula can give them; release 14 identifies the
+  covering-pair constraint graph as the governing structure and stages
+  the k = 1, n = 3 exact computation — the box is [16, 45,360]);
+- the covering-free product theorem (do per-signature counts multiply
+  exactly across pairwise non-covering families, for all n?);
+- the per-signature values for k ≥ 3, q ≥ 2 (the 7^q conjecture).
 
 Settled since first posed: the general fixed-point-free product formula
 — **proved** for every k and n (release 13, extending the k = 1 crown
 constituent); the equal-fiber factorization — **refuted** at k = 1,
-n = 3 (release 13: joint 21 < 25, fibers 5,5,5,3,3).
+n = 3 (release 13: joint 21 < 25, fibers 5,5,5,3,3); the cross-cell
+coupling law — **proved** in the strictly stronger covering form
+(release 14: the one-hot law, all k and n; both k = 2 witness joints
+closed exactly).
 
 ## Reproducing
 
