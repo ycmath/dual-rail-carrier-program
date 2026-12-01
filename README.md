@@ -34,19 +34,21 @@ Every release in the series follows the same discipline:
 | # | Release | Result | DOI |
 |---|---|---|---|
 | 1 | [inversion-wilf-spi](https://github.com/ycmath/inversion-wilf-spi) | Wilf-type inversion/SPI results (AI-collaborative release) | [10.5281/zenodo.21474657](https://doi.org/10.5281/zenodo.21474657) |
-| 2 | [cohomological-price-of-not](https://github.com/ycmath/cohomological-price-of-not) | The decrease invariant acquires a cohomological address: χ_σ is the unique character pricing negation; d(f) = minimal nested χ_σ-tower length (AI-collaborative release) | [10.5281/zenodo.21775055](https://doi.org/10.5281/zenodo.21775055) |
+| 2 | [cohomological-price-of-not](https://github.com/ycmath/cohomological-price-of-not) | The decrease invariant acquires a cohomological address: χ_σ is the unique character pricing negation; d(f) = minimal nested χ_σ-tower length (AI-collaborative release) | [10.5281/zenodo.21774597](https://doi.org/10.5281/zenodo.21774597) |
 | 3 | [finite-energy-epistemic-logic](https://github.com/ycmath/finite-energy-epistemic-logic) | **Paper I.** Ternary logic of explicit unresolved states: T₀ as the load-bearing obstruction, conservative pointed extension by typed open update, finite-energy event bounds, dual-rail negation geometry | [10.5281/zenodo.21800031](https://doi.org/10.5281/zenodo.21800031) |
 | 4 | [price-of-not-on-d4](https://github.com/ycmath/price-of-not-on-d4) | **Paper II.** The exact negation-complexity law ν(f) = dec(f) on the resolved face of D4 — the four-valued, formula-exact counterpart of Markov/Morizumi | [10.5281/zenodo.21800033](https://doi.org/10.5281/zenodo.21800033) |
 | 5 | [t0-coatom-ternary](https://github.com/ycmath/t0-coatom-ternary) | T₀ = Pol({0}) is a maximal clone on {0,1,2}: a self-contained, kernel-verified Słupecki-style endpoint proof | [10.5281/zenodo.21866478](https://doi.org/10.5281/zenodo.21866478) |
 | 6 | [dual-rail-crown](https://github.com/ycmath/dual-rail-crown) | The resolved-face crown: the closed core's outer fragment = the self-dual clone; count 2^(2^(n−1)); one-constant completion | [10.5281/zenodo.21866741](https://doi.org/10.5281/zenodo.21866741) |
 | 7 | [odd-flat-selector-count](https://github.com/ycmath/odd-flat-selector-count) | On the odd flat carrier: the linear routing law refuted; the exact ternary selector count C(3, k≥3) = 103,275 | [10.5281/zenodo.21868044](https://doi.org/10.5281/zenodo.21868044) |
-| 8 | [demorgan-degree-three-no-go](https://github.com/ycmath/demorgan-degree-three-no-go) | No genuine degree-three De Morgan cohomology of the carrier, either characteristic: separability vacuum + sharp counter-family (char 0), four-corner collapse (char 2) — degree-axis rigidity | [10.5281/zenodo.21868976](https://doi.org/10.5281/zenodo.21868976) |
-| 9 | [carry-bidegree-decoupling](https://github.com/ycmath/carry-bidegree-decoupling) | The carry is the socle differential of the resolved block (Ext¹ class = resolved-face character), and it decouples from every degree-three Hochschild/associator class by first-quadrant index arithmetic, uniformly in r | [10.5281/zenodo.21869440](https://doi.org/10.5281/zenodo.21869440) |
+| 8 | [demorgan-degree-three-no-go](https://github.com/ycmath/demorgan-degree-three-no-go) | No genuine degree-three De Morgan cohomology of the carrier, either characteristic: separability vacuum + sharp counter-family (char 0), four-corner collapse (char 2) — degree-axis rigidity | [10.5281/zenodo.21868927](https://doi.org/10.5281/zenodo.21868927) |
+| 9 | [carry-bidegree-decoupling](https://github.com/ycmath/carry-bidegree-decoupling) | The carry is the socle differential of the resolved block (Ext¹ class = resolved-face character), and it decouples from every degree-three Hochschild/associator class by first-quadrant index arithmetic, uniformly in r | [10.5281/zenodo.21869439](https://doi.org/10.5281/zenodo.21869439) |
 | 10 | [carry-qec-distinct-siblings](https://github.com/ycmath/carry-qec-distinct-siblings) | The carry and the CSS-code Bockstein obstructions are distinct siblings: native tower stops (all m), twisted tower absorbs (δ(e)=0), axiom-scoped no-go — with the external anchor verified at the equation level | [10.5281/zenodo.21869871](https://doi.org/10.5281/zenodo.21869871) |
 | 11 | **[carrier-r-flip](https://github.com/ycmath/carrier-r-flip)** (capstone) | The R-flip: one degree-one, 2-primary obstruction with three faces — the receptor trichotomy (carry ≠ dec, witness P), Theorem 0 (cohomological minimality) assembled from the published companions, and the Isaksen degree-two contrast. Lean: 30 theorems, all axiom-free | [10.5281/zenodo.21870654](https://doi.org/10.5281/zenodo.21870654) |
 | 12 | [gamma-tower-split-positive](https://github.com/ycmath/gamma-tower-split-positive) | The carrier's internal 2-adic tower is split-positive: route-forcing (no uniserial length-3 module over 𝔽₂[V₄]), the all-m closed-form ladder, the η class, levelwise obstruction values without a persistent class | [10.5281/zenodo.21871946](https://doi.org/10.5281/zenodo.21871946) |
 | 13 | [flat-clone-counting-corrected](https://github.com/ycmath/flat-clone-counting-corrected) | Corrections and the per-signature theory: the even-carrier routing law proved for every k and n (∏_b (2b)^(S(n,b)·2^(n−b))); per-signature values 2q+1 (k=1), 5^q (k=2, Lean, axioms [propext, Classical.choice, Quot.sound]), 2k+1 (q=1); the multiplicative assembly refuted by finite witnesses (joint 21 < 25, fibers 5,5,5,3,3; the k≥2 even-part determination witness) | [10.5281/zenodo.21887403](https://doi.org/10.5281/zenodo.21887403) |
 | 14 | [onehot-assembly-dichotomy](https://github.com/ycmath/onehot-assembly-dichotomy) | The covering one-hot law proved for every k and n: any two gaps whose e-blocks cover [n] carry at least one routing datum e (W′ two-point invariant, 4k+7 elements); the k=1, n=3 deficit fully explained (no second mechanism); the k=2 witness joint counts closed exactly by a guarded global construction (overlap 15,625 = 125², disjoint 5,625) — the assembly dichotomy exact; exact ⊤-guards for covering gaps impossible | [10.5281/zenodo.22069704](https://doi.org/10.5281/zenodo.22069704) |
+| 15 | [dual-rail-weyl-clifford-atlas](https://github.com/ycmath/dual-rail-weyl-clifford-atlas) | Positive substrate sequel to #10 §9: H²(V₄; 𝔽₂) central-extension partition, all-m pointwise δ_m(d_m) = c_WC, χ_σ-corrected Walsh equivariance, all-q extraspecial MUOFI + inversion-free affine coset FWHT recovery, simultaneous all-q β-first J-coset optimality (S*_12 κ = 2 across all 12 contiguous 25% lesions), and EDROH + idempotent-floor monoid (AI-collaborative; Lean v4.35.0: 112 theorems, `[propext, Quot.sound]`) | pending Zenodo mint (`v1.0.0`) |
+| 16 | [weyl-chart-boundary-identification](https://github.com/ycmath/weyl-chart-boundary-identification) | Dynamic execution & non-backpropagative circuit learning sequel to #15: isometric flat Weyl chart, address-chirp bridge to #15, unpacking-free native right action for Clifford & non-Clifford phase-polynomial gates (zero false CON), optimal Q = m(q + D_t) deep boundary identification via top-down Reed–Muller shift peeling (constant-1 decision-tree lower bound + converse singular-B gauge), and single-Hadamard mixing dichotomy (AI-collaborative; Lean v4.35.0: 82 theorems, `[propext, Quot.sound]`) | pending Zenodo mint (`v1.0.0`) |
 
 ## How the releases fit together
 
@@ -65,6 +67,8 @@ graph TD
     GT["12. gamma tower split-positive<br/>(levelwise values, no persistent class)"]
     FC["13. flat clone counting corrected<br/>(even routing law all k; assembly refuted)"]
     OH["14. one-hot law + assembly dichotomy<br/>(covering law all k, n; witness closed exact)"]
+    WC["15. Weyl-Clifford operator atlas<br/>(delta_m(d_m) = c_WC, S*_12 all-12 MDS, EDROH)"]
+    WB["16. Weyl-chart boundary identification<br/>(native RM execution, Q = m(q+D_t) peeling, Hadamard dichotomy)"]
 
     W1 -->|"Paper II builds on the<br/>resolved-block theorem"| W2
     W1 -->|"scope note discharged"| CT
@@ -87,13 +91,19 @@ graph TD
     CR -->|"k = 1 case of the even law"| FC
     OF -->|"per-signature program;<br/>the sect. 8 regime corrected,<br/>equal-fiber refuted"| FC
     FC -->|"the deficit's candidate coupling law<br/>proved (covering form);<br/>witness joints upgraded to exact"| OH
+    QN -->|"sect. 9 positive substrate<br/>+ delta_m(d_m) = xy"| WC
+    W1 -->|"Fix(P) + Flip(P) + T0 floor"| WC
+    RF -->|"dec(P) = 0 rail swap"| WC
+    WC -->|"address-chirp bridge<br/>+ EDROH defect transport"| WB
 ```
 
 The Lean developments are shared where the mathematics is: the coatom
 release reuses Paper I's `Ternary`/`Theory` modules; the crown release
 extends Paper II's `Wcy2` library; the selector-count release ships an
 independent `FlatCarrier` library (abstract Baker–Pixley interpolation +
-concrete nine-element carrier).
+concrete nine-element carrier); releases 15 and 16 ship standalone
+core-only Lean `v4.35.0` libraries (`WCAtlas` and `WeylChart`,
+`[propext, Quot.sound]`, zero `Classical.choice`).
 
 ## Open problems of the program
 
@@ -108,7 +118,10 @@ Stated precisely in the individual papers; headline items:
   the k = 1, n = 3 exact computation — the box is [16, 45,360]);
 - the covering-free product theorem (do per-signature counts multiply
   exactly across pairwise non-covering families, for all n?);
-- the per-signature values for k ≥ 3, q ≥ 2 (the 7^q conjecture).
+- the per-signature values for k ≥ 3, q ≥ 2 (the 7^q conjecture);
+- the multi-Hadamard sum-over-paths query-complexity phase transition
+  as a function of Hadamard layer count h vs. register width q on the
+  flat Weyl operator chart (release 16 §5).
 
 Settled since first posed: the general fixed-point-free product formula
 — **proved** for every k and n (release 13, extending the k = 1 crown
@@ -116,7 +129,12 @@ constituent); the equal-fiber factorization — **refuted** at k = 1,
 n = 3 (release 13: joint 21 < 25, fibers 5,5,5,3,3); the cross-cell
 coupling law — **proved** in the strictly stronger covering form
 (release 14: the one-hot law, all k and n; both k = 2 witness joints
-closed exactly).
+closed exactly); the positive Pauli/Clifford substrate correspondence
+deferred in release 10 §9 — **established** via δ_m(d_m) = [c_WC] ∈
+H²(V₄; 𝔽₂) with simultaneous all-q β-first J_q-coset erasure optimality
+and EDROH (release 15), together with unpacking-free phase-polynomial
+execution, optimal Q = m(q + D_t) deep boundary identification, and the
+single-Hadamard mixing dichotomy (release 16).
 
 ## Reproducing
 
