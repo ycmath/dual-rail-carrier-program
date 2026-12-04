@@ -48,7 +48,7 @@ Every release in the series follows the same discipline:
 | 13 | [flat-clone-counting-corrected](https://github.com/ycmath/flat-clone-counting-corrected) | Corrections and the per-signature theory: the even-carrier routing law proved for every k and n (∏_b (2b)^(S(n,b)·2^(n−b))); per-signature values 2q+1 (k=1), 5^q (k=2, Lean, axioms [propext, Classical.choice, Quot.sound]), 2k+1 (q=1); the multiplicative assembly refuted by finite witnesses (joint 21 < 25, fibers 5,5,5,3,3; the k≥2 even-part determination witness) | [10.5281/zenodo.21887403](https://doi.org/10.5281/zenodo.21887403) |
 | 14 | [onehot-assembly-dichotomy](https://github.com/ycmath/onehot-assembly-dichotomy) | The covering one-hot law proved for every k and n: any two gaps whose e-blocks cover [n] carry at least one routing datum e (W′ two-point invariant, 4k+7 elements); the k=1, n=3 deficit fully explained (no second mechanism); the k=2 witness joint counts closed exactly by a guarded global construction (overlap 15,625 = 125², disjoint 5,625) — the assembly dichotomy exact; exact ⊤-guards for covering gaps impossible | [10.5281/zenodo.22069704](https://doi.org/10.5281/zenodo.22069704) |
 | 15 | [dual-rail-weyl-clifford-atlas](https://github.com/ycmath/dual-rail-weyl-clifford-atlas) | Positive substrate sequel to #10 §9: H²(V₄; 𝔽₂) central-extension partition, all-m pointwise δ_m(d_m) = c_WC, χ_σ-corrected Walsh equivariance, all-q extraspecial MUOFI + inversion-free affine coset FWHT recovery, simultaneous all-q β-first J-coset optimality (S*_12 κ = 2 across all 12 contiguous 25% lesions), and EDROH + idempotent-floor monoid (AI-collaborative; Lean v4.35.0: 112 theorems, `[propext, Quot.sound]`) | [10.5281/zenodo.24722511](https://doi.org/10.5281/zenodo.24722511) |
-| 16 | [weyl-chart-boundary-identification](https://github.com/ycmath/weyl-chart-boundary-identification) | Dynamic execution & non-backpropagative circuit learning sequel to #15: isometric flat Weyl chart, address-chirp bridge to #15, unpacking-free native right action for Clifford & non-Clifford phase-polynomial gates (zero false CON), optimal Q = m(q + D_t) deep boundary identification via top-down Reed–Muller shift peeling (constant-1 decision-tree lower bound + converse singular-B gauge), and single-Hadamard mixing dichotomy (AI-collaborative; Lean v4.35.0: 82 theorems, `[propext, Quot.sound]`) | [10.5281/zenodo.24722581](https://doi.org/10.5281/zenodo.24722581) |
+| 16 | [weyl-chart-boundary-identification](https://github.com/ycmath/weyl-chart-boundary-identification) | Dynamic execution & non-backpropagative circuit learning sequel to #15: isometric flat Weyl chart, address-chirp bridge to #15, chart-native right action for Clifford & non-Clifford phase-polynomial gates (exact epistemic defect preservation), optimal Q = m(q + D_t) deep boundary identification via top-down Reed–Muller shift peeling (constant-1 decision-tree lower bound + converse singular-B gauge), single-Hadamard minimax recovery (q + D_{t,q} adaptive, 2(q + D_{t,q-1}) predetermined), multi-Hadamard quadratic path observability (|K_W| ∈ {0, 2^{h-r/2}}, injective E|_R, O(h³) symplectic elimination), all-(q, μ, t) partial/full Hadamard & known-support real-Clifford query optima, two-boundary Clifford gauges + nonlocal multi-seam CZ equivalence, and cubic #P-hardness boundary (AI-collaborative; Lean v4.35.0: 110 theorems, `[propext, Quot.sound]`) | [10.5281/zenodo.24722581](https://doi.org/10.5281/zenodo.24722581) |
 
 ## How the releases fit together
 
@@ -119,9 +119,10 @@ Stated precisely in the individual papers; headline items:
 - the covering-free product theorem (do per-signature counts multiply
   exactly across pairwise non-covering families, for all n?);
 - the per-signature values for k ≥ 3, q ≥ 2 (the 7^q conjecture);
-- the multi-Hadamard sum-over-paths query-complexity phase transition
-  as a function of Hadamard layer count h vs. register width q on the
-  flat Weyl operator chart (release 16 §5).
+- minimax scalar-query complexity on fixed multi-seam skeletons with
+  unknown interior layers and nonlocal equivalence groups of tied
+  unknown libraries across multiple Hadamard seams on the flat Weyl
+  operator chart (release 16 §7).
 
 Settled since first posed: the general fixed-point-free product formula
 — **proved** for every k and n (release 13, extending the k = 1 crown
@@ -132,9 +133,11 @@ coupling law — **proved** in the strictly stronger covering form
 closed exactly); the positive Pauli/Clifford substrate correspondence
 deferred in release 10 §9 — **established** via δ_m(d_m) = [c_WC] ∈
 H²(V₄; 𝔽₂) with simultaneous all-q β-first J_q-coset erasure optimality
-and EDROH (release 15), together with unpacking-free phase-polynomial
-execution, optimal Q = m(q + D_t) deep boundary identification, and the
-single-Hadamard mixing dichotomy (release 16).
+and EDROH (release 15), together with chart-native phase-polynomial
+execution, optimal Q = m(q + D_t) deep boundary identification, sharp
+all-(q, μ, t) single- and multi-Hadamard anchored query optima, quadratic path
+observability (injective E|_R and O(h³) symplectic elimination), and
+two-boundary vs. multi-seam Clifford gauge structure (release 16).
 
 ## Reproducing
 
