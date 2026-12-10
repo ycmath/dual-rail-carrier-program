@@ -49,6 +49,9 @@ Every release in the series follows the same discipline:
 | 14 | [onehot-assembly-dichotomy](https://github.com/ycmath/onehot-assembly-dichotomy) | The covering one-hot law proved for every k and n: any two gaps whose e-blocks cover [n] carry at least one routing datum e (W′ two-point invariant, 4k+7 elements); the k=1, n=3 deficit fully explained (no second mechanism); the k=2 witness joint counts closed exactly by a guarded global construction (overlap 15,625 = 125², disjoint 5,625) — the assembly dichotomy exact; exact ⊤-guards for covering gaps impossible | [10.5281/zenodo.22069704](https://doi.org/10.5281/zenodo.22069704) |
 | 15 | [dual-rail-weyl-clifford-atlas](https://github.com/ycmath/dual-rail-weyl-clifford-atlas) | Positive substrate sequel to #10 §9: H²(V₄; 𝔽₂) central-extension partition, all-m pointwise δ_m(d_m) = c_WC, χ_σ-corrected Walsh equivariance, all-q extraspecial MUOFI + inversion-free affine coset FWHT recovery, simultaneous all-q β-first J-coset optimality (S*_12 κ = 2 across all 12 contiguous 25% lesions), and EDROH + idempotent-floor monoid (AI-collaborative; Lean v4.35.0: 112 theorems, `[propext, Quot.sound]`) | [10.5281/zenodo.24722511](https://doi.org/10.5281/zenodo.24722511) |
 | 16 | [weyl-chart-boundary-identification](https://github.com/ycmath/weyl-chart-boundary-identification) | Dynamic execution & non-backpropagative circuit learning sequel to #15: isometric flat Weyl chart, address-chirp bridge to #15, chart-native right action for Clifford & non-Clifford phase-polynomial gates (exact epistemic defect preservation), optimal Q = m(q + D_t) deep boundary identification via top-down Reed–Muller shift peeling (constant-1 decision-tree lower bound + converse singular-B gauge), single-Hadamard minimax recovery (q + D_{t,q} adaptive, 2(q + D_{t,q-1}) predetermined), multi-Hadamard quadratic path observability (|K_W| ∈ {0, 2^{h-r/2}}, injective E|_R, O(h³) symplectic elimination), all-(q, μ, t) partial/full Hadamard & known-support real-Clifford query optima, two-boundary Clifford gauges + nonlocal multi-seam CZ equivalence, and cubic #P-hardness boundary (AI-collaborative; Lean v4.35.0: 110 theorems, `[propext, Quot.sound]`) | [10.5281/zenodo.24722581](https://doi.org/10.5281/zenodo.24722581) |
+| 17 | [weyl-chart-multiseam-gauges](https://github.com/ycmath/weyl-chart-multiseam-gauges) | Multi-seam sequel to #16: known-support real-Clifford minimax trichotomy (`k = q`, `k = q − 1`, `0 ≤ k ≤ q − 2` 1-query gap) via constructive `GL_m(𝔽₂) + GL_m(𝔽₂) = Mat_m(𝔽₂)`, fixed two-seam symplectic Bruhat double-coset strata in `O⁺(2q, 𝔽₂)` (full-seam image `456 < 720` at `q = 3`) + all-`(q, S₁, S₂, t)` interior & right-anchored compression (`6 < 7 < 10`), untied `s`-seam nonlocal indices (`{3, 15, 162}` at `s = 3`), parity-kernel/CNOT survival classification, and anchorless tied-library collapse via multi-seam peeling (AI-collaborative; Lean v4.35.0 `MultiSeam`: 126 theorems, `[propext, Quot.sound]`, zero `Classical.choice`) | [10.5281/zenodo.25030085](https://doi.org/10.5281/zenodo.25030085) |
+| 18 | [edroh-hierarchical-tree-programming](https://github.com/ycmath/edroh-hierarchical-tree-programming) | Degree-`2^L` hierarchical sequel to #15–#16: general monomial Weyl execution `U_{π,φ}` + depth-`O(log n)` Toffoli trees, EDROH `Fix(J) ⊕ Flip(J)` ultrametric rescue over signed height collisions (`CON` localization, arbitrary fan-in `g_x(U)` recovery), sharp passive/adaptive `(2n−3)!!`/3-regime predetermined minimax lower bounds (`7 < 11` at `n = 4`), and `16η → 12η → 8η` anchored noise stability + Hoeffding physical shot complexity (AI-collaborative; Lean v4.35.0 `TreeWeyl`: 113 theorems, `[propext, Quot.sound]`, zero `Classical.choice`) | [10.5281/zenodo.25030131](https://doi.org/10.5281/zenodo.25030131) |
+| 19 | [odd-prime-srail-edroh-atlas](https://github.com/ycmath/odd-prime-srail-edroh-atlas) | Odd-prime multi-evidence synthesis extending #13–#15: `p₊^(1+2q)` Heisenberg–Weyl operator atlas over `ℤ[ζ_p]` (`H²(C_p²; 𝔽_p)` rank-1 impossibility vs. rank-2 unipotent realization, inversion-free `O(n_C)` affine erasure recovery, `𝔽_{p²}` Graeco-Latin 5-partition MDS bounds `κ ∈ {√p, p}`), `s`-rail EDROH idempotent-floor monoid `⋆_f^(s)`, and `T₀`-safe self-addressing demodulation unified with #14's covering one-hot law (AI-collaborative; Lean v4.35.0 `SRailAtlas`: 221 theorems, `[propext, Quot.sound]`, zero `Classical.choice`) | [10.5281/zenodo.25030209](https://doi.org/10.5281/zenodo.25030209) |
 
 ## How the releases fit together
 
@@ -69,6 +72,9 @@ graph TD
     OH["14. one-hot law + assembly dichotomy<br/>(covering law all k, n; witness closed exact)"]
     WC["15. Weyl-Clifford operator atlas<br/>(delta_m(d_m) = c_WC, S*_12 all-12 MDS, EDROH)"]
     WB["16. Weyl-chart boundary identification<br/>(native RM execution, Q = m(q+D_t) peeling, Hadamard dichotomy)"]
+    MS["17. multi-seam Weyl gauges<br/>(GL_m sumset, Bruhat strata, tied collapse)"]
+    ET["18. hierarchical EDROH tree programming<br/>(degree-2^L LCA, 8-eta noise + shots)"]
+    OP["19. odd-prime s-rail EDROH atlas<br/>(p_+^(1+2q), s-rail monoid, self-addressing)"]
 
     W1 -->|"Paper II builds on the<br/>resolved-block theorem"| W2
     W1 -->|"scope note discharged"| CT
@@ -95,14 +101,23 @@ graph TD
     W1 -->|"Fix(P) + Flip(P) + T0 floor"| WC
     RF -->|"dec(P) = 0 rail swap"| WC
     WC -->|"address-chirp bridge<br/>+ EDROH defect transport"| WB
+    WB -->|"open probs 1a/1b/2:<br/>trichotomy, Bruhat + tied collapse"| MS
+    WC -->|"Fix(J) + Flip(J)<br/>dual-rail rescue"| ET
+    WB -->|"monomial Weyl + open prob 3b:<br/>degree-2^L + noise shots"| ET
+    W1 -->|"T0 pointed zero +<br/>unresolved state"| ET
+    WC -->|"p = 2 atlas lifted to<br/>p_+^(1+2q) + s-rail monoid"| OP
+    OH -->|"covering one-hot law<br/>for T0 self-addressing"| OP
+    FC -->|"even/odd flat-carrier<br/>routing separation"| OP
+    QN -->|"cohomological cocycle<br/>realization framing"| OP
 ```
 
 The Lean developments are shared where the mathematics is: the coatom
 release reuses Paper I's `Ternary`/`Theory` modules; the crown release
 extends Paper II's `Wcy2` library; the selector-count release ships an
 independent `FlatCarrier` library (abstract Baker–Pixley interpolation +
-concrete nine-element carrier); releases 15 and 16 ship standalone
-core-only Lean `v4.35.0` libraries (`WCAtlas` and `WeylChart`,
+concrete nine-element carrier); releases 15–19 each ship standalone
+core-only Lean `v4.35.0` libraries (`WCAtlas`, `WeylChart`,
+`MultiSeam`, `TreeWeyl`, and `SRailAtlas`, all within
 `[propext, Quot.sound]`, zero `Classical.choice`).
 
 ## Open problems of the program
@@ -119,10 +134,9 @@ Stated precisely in the individual papers; headline items:
 - the covering-free product theorem (do per-signature counts multiply
   exactly across pairwise non-covering families, for all n?);
 - the per-signature values for k ≥ 3, q ≥ 2 (the 7^q conjecture);
-- minimax scalar-query complexity on fixed multi-seam skeletons with
-  unknown interior layers and nonlocal equivalence groups of tied
-  unknown libraries across multiple Hadamard seams on the flat Weyl
-  operator chart (release 16 §7).
+- structural subclasses of degree-3 circuits with intermediate Hadamard
+  gates admitting bounded quadratization width inside the `#P`-hard
+  multi-path regime (release 16 §7 Open Problem 3a; release 18 §7).
 
 Settled since first posed: the general fixed-point-free product formula
 — **proved** for every k and n (release 13, extending the k = 1 crown
@@ -137,7 +151,17 @@ and EDROH (release 15), together with chart-native phase-polynomial
 execution, optimal Q = m(q + D_t) deep boundary identification, sharp
 all-(q, μ, t) single- and multi-Hadamard anchored query optima, quadratic path
 observability (injective E|_R and O(h³) symplectic elimination), and
-two-boundary vs. multi-seam Clifford gauge structure (release 16).
+two-boundary vs. multi-seam Clifford gauge structure (release 16);
+release 16 §7 Open Problems 1a, 1b, and 2 — known-support balanced
+real-Clifford minimax trichotomy via `GL_m(𝔽₂) + GL_m(𝔽₂) = Mat_m(𝔽₂)`,
+fixed two-seam Bruhat strata and interior/right-anchored query optima,
+untied `s`-seam nonlocal indices, and anchorless tied-library nonlocal
+collapse (release 17); release 16 §7 Open Problem 3b — EDROH hierarchical
+tree recovery across degree-`2^L` monomial operators with sharp
+`8η` noise stability and Hoeffding physical shot complexity (release 18);
+and the odd-prime `p_+^{1+2q}` Heisenberg–Weyl atlas, `s`-rail
+idempotent-floor monoid `⋆_f^(s)`, and `#14` covering-free `T₀`-safe
+self-addressing demodulation (release 19).
 
 ## Reproducing
 
