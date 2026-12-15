@@ -54,6 +54,7 @@ Every release in the series follows the same discipline:
 | 19 | [odd-prime-srail-edroh-atlas](https://github.com/ycmath/odd-prime-srail-edroh-atlas) | Odd-prime multi-evidence synthesis extending #13–#15: `p₊^(1+2q)` Heisenberg–Weyl operator atlas over `ℤ[ζ_p]` (`H²(C_p²; 𝔽_p)` rank-1 impossibility vs. rank-2 unipotent realization, inversion-free `O(n_C)` affine erasure recovery, `𝔽_{p²}` Graeco-Latin 5-partition MDS bounds `κ ∈ {√p, p}`), `s`-rail EDROH idempotent-floor monoid `⋆_f^(s)`, and `T₀`-safe self-addressing demodulation unified with #14's covering one-hot law (AI-collaborative; Lean v4.35.0 `SRailAtlas`: 221 theorems, `[propext, Quot.sound]`, zero `Classical.choice`) | [10.5281/zenodo.25030209](https://doi.org/10.5281/zenodo.25030209) |
 | 20 | [odd-carrier-all-strata-assembly](https://github.com/ycmath/odd-carrier-all-strata-assembly) | Direct all-strata lattice assembly normal form ([v1.0.0](https://github.com/ycmath/odd-carrier-all-strata-assembly/releases/tag/v1.0.0)): constructive canonical bijection O_{k,n} ↔ Spec for all k, n ≥ 1 via 4-constraint covering Spec and 5-case zero-leakage gadgets over W′, with constraint-4 necessity witness at (n, k) = (4, 1) and negative build mutant; exact all-parameter enumeration \|O_{k,n}\| = F(k,n) · Z_{Cover_n}(w) and universal two-branch cover law (n ≥ 3: 1-valued at n = 3, strictly 2-valued iff n ≥ 4) with three distinct k-stabilization thresholds (diffuse factors d_{inact}, d_{act} at k ≥ n − 2 [k ≥ 3 for n = 5]; \|L(n,k)\| and fiber_n(k) = Z_{Cover_n}(w) at k ≥ n − 1 [k ≥ 4 for n = 5]; F(k,n) and \|O_{k,n}\| at k ≥ n [k ≥ 5 for n = 5]), separating at n = 5 into decimal digit counts \|L(5, k≥4)\| = 173, fiber_5(k≥4) = Z_{Cover_5}(w) = 242, F(4,5) = 173 vs F(5,5) = 174, and \|O_{4,5}\| = 415 vs \|O_{5,5}\| = 416, alongside corrected 50-digit \|O_{2,4}\|; corona polynomials for n = 4 (3K_2), n = 5 (20-vertex Petersen corona L_3 ∘ K_1, 17,984 independent sets from 10-vertex KG(5,2)), n = 6 (192 independent sets of KG(6,2)), and 267-term n = 7 reduction (coefficient sum 22,021,982), proving non-integrality D_n(k) ∉ ℤ for all k ≥ 1 at n = 4, 5, 6 unconditionally on Z_{Cover_n}(w) and at n = 7 on dInact7Formula (general n ≥ 8 open, CAR-O03). Lean v4.35.0 core-only OddCarrier (8 modules, 316 public theorems within [propext, Quot.sound], 132 targets audited in axcheck.log) | [10.5281/zenodo.25179276](https://doi.org/10.5281/zenodo.25179276) |
 | 21 | [odd-carrier-cover-ratios](https://github.com/ycmath/odd-carrier-cover-ratios) | Non-integrality of odd flat carrier cover ratios (`CAR-O03`, [v1.0.0](https://github.com/ycmath/odd-carrier-cover-ratios/releases/tag/v1.0.0)): exact non-materialized prime-power folding (`m <= 8`), two-sided shifted-fraction bounds, `(4+5)`-bipartite `KG(9,4)` scalar evaluation mod Pocklington prime `P = 3^{126}+2` closing `D_9(1) not in Z`, `5`-adic `D_9(2)` closure completing all `n = 4..9`, `(10, k >= 3)`, `(11, k >= 5)`, and stabilized `(12, k >= 11)` via 3-prime 62-bit Montgomery NTT; `38` fixed-`k` Proth/Vandermonde shift lines up to `k = 16390`, infinite Zsigmondy `k = 1` primes, Theorem B1 fixed-prime exclusion (`n >= max((p+1)/2, 3)`), complete `5`-adic saturation, and `mod p^2` hyperplane Burnside reduction (earliest single open pair `(10, 1)`; `27`-page monograph + pure-stdlib verifier + zero-crate Rust engines, `10/10` pytest release gates) | [10.5281/zenodo.25221839](https://doi.org/10.5281/zenodo.25221839) |
+| 22 | [gapb-adaptivity-price](https://github.com/ycmath/gapb-adaptivity-price) ([v0.4.0](https://github.com/ycmath/gapb-adaptivity-price/releases/tag/v0.4.0)) | Two-gate adaptivity surcharge and dual resource loci of contradiction on `D_4` and `K_3` (`gapB-circuit` model: binary `P`-equivariant `IG(v,c)`/`DG(v,c)` gates over monotone, `P`-equivariant, extremal wiring `G`): **Hybrid Tier** `W_50` (`n = 3`), `dec_k(W_50) = 1`, `ν_{IG/DG}(W_50) = 3` (`+2` surcharge via Lean `v4.34.0` `TwoGateDAG` reduction + `W50_three_IG_gate_circuit` `M_W50` + pure-stdlib Python `M(6) = 7,828,354 × 4` exhaustive certificate, plus `64/64` single-`τ` formula); dual `CON` (`C`) resource loci in `K_3`: `n = 2` gate inputs (`f_0` `κ_{K_3} = 2` vs `D_4` `1`-gate + `81/81` `ν_pres = κ_{K_3}` `{0:13, 1:40, 2:28}`) and unconditional all `n = m + 3 ≥ 3` postprocessing locus resolving `CAR-O04`/`H-3` via `f_{H3,m}` (`ν_pres = 1`, `C`-free `1`-gate `D_4` circuit with off-graph `C` at `u^* ∈ K_3^{m+4}`, every monotone `1`-gate postprocessor fed by `K_3`-valued monotone gate inputs forced through `C`, `κ_{K_3} = 2`); standalone Lean `v4.34.0` core-only `GapB`: `8` modules, `93` public theorems + `1` `def two_gate_parallel_to_dag` within `[propext, Quot.sound]`, `0` `Classical.choice`, `53` headline targets in `verification/axcheck.log`, `Mut_drop_hbot.lean` negative control | [10.5281/zenodo.25226088](https://doi.org/10.5281/zenodo.25226088) |
 
 ## How the releases fit together
 
@@ -79,6 +80,7 @@ graph TD
     OP["19. odd-prime s-rail EDROH atlas<br/>(p_+^(1+2q), s-rail monoid, self-addressing)"]
     OA["20. odd carrier all-strata assembly (direct normal form all k, n; exact F·Z counting; n=4..7 non-integrality)"]
     CR21["21. odd-carrier-cover-ratios (CAR-O03: n=4..9 all k; n=10 k>=3; n=11 k>=5; n=12 k>=11; 38 shift lines)"]
+    GB["22. gapb-adaptivity-price (gapB-circuit W50 +2 Hybrid Tier; dual CON loci; CAR-O04 all n>=3)"]
 
     W1 -->|"Paper II builds on the<br/>resolved-block theorem"| W2
     W1 -->|"scope note discharged"| CT
@@ -116,6 +118,8 @@ graph TD
     OH -->|"extends W-prime covering invariant to all-strata normal form"| OA
     FC -->|"closes odd-carrier counting via F(k,n) times Z_Cover_n"| OA
     OA -->|"closes (9,1), (9,2), (10,k>=3), (11,k>=5), (12,k>=11) and Proth shift lines"| CR21
+    W1 -->|"D4/K3 knowledge order + T0 floor"| GB
+    W2 -->|"dec_k baseline vs adaptive IG/DG surcharge"| GB
 ```
 
 The Lean developments are shared where the mathematics is: the coatom
@@ -131,7 +135,13 @@ mathlib, independent of release 13's `v4.31.0` codebase), with release 20
 adapting release 14's finite `M`/`W′` definitions into an eight-module
 `OddCarrier` library (`316` public theorems within
 `[propext, Quot.sound]`, `132` targets audited in `axcheck.log`, plus the
-constraint-4 removal negative mutant).
+constraint-4 removal negative mutant). Release 22 ships a standalone Lean
+`v4.34.0` core-only `GapB` library (`8` modules, `93` public theorems +
+`1` `def` within `[propext, Quot.sound]`, `0` `Classical.choice`, `53`
+headline entries in `verification/axcheck.log`, and the
+`Mut_drop_hbot.lean` negative control), with the `W_50` lower bound at
+Hybrid Tier combining the Lean DAG reduction with a pure-stdlib Python
+`7,828,354 × 4` exhaustive certificate.
 
 ## Open problems of the program
 
@@ -151,6 +161,11 @@ Stated precisely in the individual papers; headline items:
 - structural subclasses of degree-3 circuits with intermediate Hadamard
   gates admitting bounded quadratization width inside the `#P`-hard
   multi-path regime (release 16 §7 Open Problem 3a; release 18 §7).
+- whether the `D_4` adaptivity surcharge `ν_{IG/DG}(f) - dec_k(f)` grows
+  unboundedly with arity `n`, general-`n` criteria for `ν_{IG/DG} ≤ 2`,
+  characterizing `κ_{K_3}(f) - ν_pres(f)` for `n ≥ 3` and `ν_pres ≥ 2`,
+  and internalizing the `7,828,354 × 4` `W_50` certificate inside Lean
+  (release 22 §5 OP1–OP2).
 
 Settled since first posed: the general fixed-point-free product formula
 — **proved** for every k and n (release 13, extending the k = 1 crown
@@ -189,7 +204,12 @@ and `F(k,n)` and `|O_{k,n}|` at `k ≥ n` [`k ≥ 5` for `n = 5`] — into
 `n = 5` decimal digit counts `|L(5, k≥4)|` = 173, `fiber_5(k≥4)` = 242,
 `F(4,5)` = 173 vs `F(5,5)` = 174, and `|O_{4,5}|` = 415 vs `|O_{5,5}|` =
 416, alongside 50-digit `|O_{2,4}|`, and `(2k+1)^q` local `e`-forcing
-completions for `k ≥ 2` [`7^q` at `k = 3`, `2q+1` at `k = 1`]).
+completions for `k ≥ 2` [`7^q` at `k = 3`, `2q+1` at `k = 1`]); and
+the `W_50` `+2` adaptivity surcharge (`dec_k(W_50) = 1 < 3 =
+ν_{IG/DG}(W_50)`, Hybrid Tier) together with the unconditional
+all-`n ≥ 3` resolution of `CAR-O04` (`H-3`) establishing `CON` as an
+independent postprocessing resource in `K_3` (`ν_pres = 1 < 2 =
+κ_{K_3}` vs. `n = 2` equality `ν_pres = κ_{K_3}`) (release 22).
 
 ## Reproducing
 
