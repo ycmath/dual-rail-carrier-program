@@ -53,6 +53,7 @@ Every release in the series follows the same discipline:
 | 18 | [edroh-hierarchical-tree-programming](https://github.com/ycmath/edroh-hierarchical-tree-programming) | Degree-`2^L` hierarchical sequel to #15–#16: general monomial Weyl execution `U_{π,φ}` + depth-`O(log n)` Toffoli trees, EDROH `Fix(J) ⊕ Flip(J)` ultrametric rescue over signed height collisions (`CON` localization, arbitrary fan-in `g_x(U)` recovery), sharp passive/adaptive `(2n−3)!!`/3-regime predetermined minimax lower bounds (`7 < 11` at `n = 4`), and `16η → 12η → 8η` anchored noise stability + Hoeffding physical shot complexity (AI-collaborative; Lean v4.35.0 `TreeWeyl`: 113 theorems, `[propext, Quot.sound]`, zero `Classical.choice`) | [10.5281/zenodo.25030131](https://doi.org/10.5281/zenodo.25030131) |
 | 19 | [odd-prime-srail-edroh-atlas](https://github.com/ycmath/odd-prime-srail-edroh-atlas) | Odd-prime multi-evidence synthesis extending #13–#15: `p₊^(1+2q)` Heisenberg–Weyl operator atlas over `ℤ[ζ_p]` (`H²(C_p²; 𝔽_p)` rank-1 impossibility vs. rank-2 unipotent realization, inversion-free `O(n_C)` affine erasure recovery, `𝔽_{p²}` Graeco-Latin 5-partition MDS bounds `κ ∈ {√p, p}`), `s`-rail EDROH idempotent-floor monoid `⋆_f^(s)`, and `T₀`-safe self-addressing demodulation unified with #14's covering one-hot law (AI-collaborative; Lean v4.35.0 `SRailAtlas`: 221 theorems, `[propext, Quot.sound]`, zero `Classical.choice`) | [10.5281/zenodo.25030209](https://doi.org/10.5281/zenodo.25030209) |
 | 20 | [odd-carrier-all-strata-assembly](https://github.com/ycmath/odd-carrier-all-strata-assembly) | Direct all-strata lattice assembly normal form ([v1.0.0](https://github.com/ycmath/odd-carrier-all-strata-assembly/releases/tag/v1.0.0)): constructive canonical bijection O_{k,n} ↔ Spec for all k, n ≥ 1 via 4-constraint covering Spec and 5-case zero-leakage gadgets over W′, with constraint-4 necessity witness at (n, k) = (4, 1) and negative build mutant; exact all-parameter enumeration \|O_{k,n}\| = F(k,n) · Z_{Cover_n}(w) and universal two-branch cover law (n ≥ 3: 1-valued at n = 3, strictly 2-valued iff n ≥ 4) with three distinct k-stabilization thresholds (diffuse factors d_{inact}, d_{act} at k ≥ n − 2 [k ≥ 3 for n = 5]; \|L(n,k)\| and fiber_n(k) = Z_{Cover_n}(w) at k ≥ n − 1 [k ≥ 4 for n = 5]; F(k,n) and \|O_{k,n}\| at k ≥ n [k ≥ 5 for n = 5]), separating at n = 5 into decimal digit counts \|L(5, k≥4)\| = 173, fiber_5(k≥4) = Z_{Cover_5}(w) = 242, F(4,5) = 173 vs F(5,5) = 174, and \|O_{4,5}\| = 415 vs \|O_{5,5}\| = 416, alongside corrected 50-digit \|O_{2,4}\|; corona polynomials for n = 4 (3K_2), n = 5 (20-vertex Petersen corona L_3 ∘ K_1, 17,984 independent sets from 10-vertex KG(5,2)), n = 6 (192 independent sets of KG(6,2)), and 267-term n = 7 reduction (coefficient sum 22,021,982), proving non-integrality D_n(k) ∉ ℤ for all k ≥ 1 at n = 4, 5, 6 unconditionally on Z_{Cover_n}(w) and at n = 7 on dInact7Formula (general n ≥ 8 open, CAR-O03). Lean v4.35.0 core-only OddCarrier (8 modules, 316 public theorems within [propext, Quot.sound], 132 targets audited in axcheck.log) | [10.5281/zenodo.25179276](https://doi.org/10.5281/zenodo.25179276) |
+| 21 | [odd-carrier-cover-ratios](https://github.com/ycmath/odd-carrier-cover-ratios) | Non-integrality of odd flat carrier cover ratios (`CAR-O03`, [v1.0.0](https://github.com/ycmath/odd-carrier-cover-ratios/releases/tag/v1.0.0)): exact non-materialized prime-power folding (`m <= 8`), two-sided shifted-fraction bounds, `(4+5)`-bipartite `KG(9,4)` scalar evaluation mod Pocklington prime `P = 3^{126}+2` closing `D_9(1) not in Z`, `5`-adic `D_9(2)` closure completing all `n = 4..9`, `(10, k >= 3)`, `(11, k >= 5)`, and stabilized `(12, k >= 11)` via 3-prime 62-bit Montgomery NTT; `38` fixed-`k` Proth/Vandermonde shift lines up to `k = 16390`, infinite Zsigmondy `k = 1` primes, Theorem B1 fixed-prime exclusion (`n >= max((p+1)/2, 3)`), complete `5`-adic saturation, and `mod p^2` hyperplane Burnside reduction (earliest single open pair `(10, 1)`; `27`-page monograph + pure-stdlib verifier + zero-crate Rust engines, `10/10` pytest release gates) | [10.5281/zenodo.25221839](https://doi.org/10.5281/zenodo.25221839) |
 
 ## How the releases fit together
 
@@ -77,6 +78,7 @@ graph TD
     ET["18. hierarchical EDROH tree programming<br/>(degree-2^L LCA, 8-eta noise + shots)"]
     OP["19. odd-prime s-rail EDROH atlas<br/>(p_+^(1+2q), s-rail monoid, self-addressing)"]
     OA["20. odd carrier all-strata assembly (direct normal form all k, n; exact F·Z counting; n=4..7 non-integrality)"]
+    CR21["21. odd-carrier-cover-ratios (CAR-O03: n=4..9 all k; n=10 k>=3; n=11 k>=5; n=12 k>=11; 38 shift lines)"]
 
     W1 -->|"Paper II builds on the<br/>resolved-block theorem"| W2
     W1 -->|"scope note discharged"| CT
@@ -113,6 +115,7 @@ graph TD
     QN -->|"cohomological cocycle<br/>realization framing"| OP
     OH -->|"extends W-prime covering invariant to all-strata normal form"| OA
     FC -->|"closes odd-carrier counting via F(k,n) times Z_Cover_n"| OA
+    OA -->|"closes (9,1), (9,2), (10,k>=3), (11,k>=5), (12,k>=11) and Proth shift lines"| CR21
 ```
 
 The Lean developments are shared where the mathematics is: the coatom
@@ -135,12 +138,13 @@ constraint-4 removal negative mutant).
 Stated precisely in the individual papers; headline items:
 
 - general non-integrality `D_n(k) = Z_{Cover_n}(w) / |L(n,k)| ∉ ℤ` on
-  the odd flat carrier for `n ≥ 8` (`CAR-O03` — proved for all `k ≥ 1`
-  at `n = 4, 5, 6` unconditionally on `Z_{Cover_n}(w)` and at `n = 7` on
-  the 267-term formula `dInact7Formula`; release 20 establishes strict
-  two-valuedness `d_inact > d_act` iff `n ≥ 4`, settling the legacy
-  general-arity `C(n,k)` expectation in favor of the common even-base
-  fiber `Z_{Cover_n}(w)` strictly exceeding `|L(n,k)|`);
+  the odd flat carrier (`CAR-O03` — proved unconditionally for all `k ≥ 1`
+  at `n = 4..9`, `(10, k ≥ 3)`, `(11, k ≥ 5)`, and stabilized `(12, k ≥ 11)`,
+  plus `38` fixed-`k` Proth/Vandermonde lines and infinite Zsigmondy `k = 1`
+  primes in release 21, extending release 20's all-strata normal form and
+  strict two-valuedness `d_inact > d_act` iff `n ≥ 4`; earliest open pair
+  `(10, 1)`, remaining finite pairs `(10, 1..2)`, `(11, 1..4)`, `(12, 1..10)`,
+  and `n ≥ 13`);
 - constructive kernel-level reduction of residual corona polynomials at
   `n ≥ 7` without subset enumeration (completing the semantic bridge
   from graph `Z_{Cover_n}(w)` to `dInact7Formula` and higher arities);
