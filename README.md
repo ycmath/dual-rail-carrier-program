@@ -57,6 +57,7 @@ Every release in the series follows the same discipline:
 | 22 | [gapb-adaptivity-price](https://github.com/ycmath/gapb-adaptivity-price) ([v0.4.0](https://github.com/ycmath/gapb-adaptivity-price/releases/tag/v0.4.0)) | Two-gate adaptivity surcharge and dual resource loci of contradiction on `D_4` and `K_3` (`gapB-circuit` model: binary `P`-equivariant `IG(v,c)`/`DG(v,c)` gates over monotone, `P`-equivariant, extremal wiring `G`): **Hybrid Tier** `W_50` (`n = 3`), `dec_k(W_50) = 1`, `ν_{IG/DG}(W_50) = 3` (`+2` surcharge via Lean `v4.34.0` `TwoGateDAG` reduction + `W50_three_IG_gate_circuit` `M_W50` + pure-stdlib Python `M(6) = 7,828,354 × 4` exhaustive certificate, plus `64/64` single-`τ` formula); dual `CON` (`C`) resource loci in `K_3`: `n = 2` gate inputs (`f_0` `κ_{K_3} = 2` vs `D_4` `1`-gate + `81/81` `ν_pres = κ_{K_3}` `{0:13, 1:40, 2:28}`) and unconditional all `n = m + 3 ≥ 3` postprocessing locus resolving `CAR-O04`/`H-3` via `f_{H3,m}` (`ν_pres = 1`, `C`-free `1`-gate `D_4` circuit with off-graph `C` at `u^* ∈ K_3^{m+4}`, every monotone `1`-gate postprocessor fed by `K_3`-valued monotone gate inputs forced through `C`, `κ_{K_3} = 2`); standalone Lean `v4.34.0` core-only `GapB`: `8` modules, `93` public theorems + `1` `def two_gate_parallel_to_dag` within `[propext, Quot.sound]`, `0` `Classical.choice`, `53` headline targets in `verification/axcheck.log`, `Mut_drop_hbot.lean` negative control | [10.5281/zenodo.25226088](https://doi.org/10.5281/zenodo.25226088) |
 | 23 | [cubic-weyl-dual-rail-defect](https://github.com/ycmath/cubic-weyl-dual-rail-defect) | Cubic Weyl-chart compilation & dual-rail collision-defect sequel to #15–#19 addressing #16 §7 Open Problem 3(a): isotropic linear quadratization width `qw_lin(C)`, mixed `(1,2)` invariants `μ_fix, μ_aff, γ(F)`, deterministic FPT `2^{O((k+1)^3)} poly(h)` & width-1 `{0,1,7}` dichotomy, exact tripartite slice rank `sr(T_C) = 3 qw_lin(C)`, `7^m` rigid optimal kernels for `m` disjoint CCZs, `q = 4` non-power-of-two cut rank `3` / sandwich `9`, compiled-translation operator bridge `Δ_min = N(‖K_W‖₁ − ‖W‖₁)`, exact parallel-coset minimum `2^k (3/2)^{max(2m−k, 0)}` & unrestricted adaptive `D_2` minimum `9`, projective `T_{add2}` bipolar global minimum `3.97685008` (`7,159/1,800 < 4`) & `Y_{1/2}` checkpoint `15/4`, elementary 4-field rank theorem `p^2 > 2p−2 > (3p−1)/2 > p`, exact `p = 3` defect `16`, and certified `p = 5, 7` intervals (AI-collaborative; Lean v4.35.0 `CubicWeyl`: 1,381 audited public decls / 921 theorems, `[propext, Quot.sound]`, zero `Classical.choice`; `v1.0.1` archive carries pre-sync label "Companion Release 20") | [10.5281/zenodo.25265366](https://doi.org/10.5281/zenodo.25265366) |
 | 24 | [odd-flat-clone-counting](https://github.com/ycmath/odd-flat-clone-counting) | All-`k`, all-`n` odd flat-carrier routing classification & exact clone counting via a distinct `#19` `β̄`-extended guard construction, independently deriving the `#20` all-`k, n` census `#G_{n,k} = F_{n,k} Z_{n,k}` (incl. `19,440` at `(1,3)`), weighted independence polynomial, covering-free product biconditional (with converse), and `(2k+1)^q` (`7^q` at `k = 3`), **plus four extensions beyond `#20`**: (i) compact `O(n + r^2)` cyclic guard & exact leaf optimum `L(t) ≥ max(n, 4r^2)` (`4n^2` for `k ≥ n ≥ 2`); (ii) exact unrestricted `R^n → M_k` clone counts (`176` at `(1,2)`, `1,056` at `(2,2)`, `9,447,168` at `(1,3)`); (iii) strict weighted upper-half-cube sandwich, parity-dependent asymptotics, and `n ≥ 10` discrete convergence; and (iv) all-`n ≥ 2`, all-`k ≥ 1` multilinear cut-rank & slice-rank blindness (`sr ∈ {2, 3}`) over a choice-free rational field (AI-collaborative; Lean v4.35.0 `OddM1AllArity`: 702 audited public entries / 625 public theorems, `[propext, Quot.sound]`, zero `Classical.choice`; `v1.0.1` archive carries pre-sync label "Companion Release 21") | [10.5281/zenodo.25265560](https://doi.org/10.5281/zenodo.25265560) |
+| 25 | [exchange-law-and-gate-typing](https://github.com/ycmath/exchange-law-and-gate-typing) ([v1.0.1](https://github.com/ycmath/exchange-law-and-gate-typing/releases/tag/v1.0.1)) | Adaptive seal-retraction exchange laws and Belnap gate-typing towers (two companion parts). **Part I (`c5-gate-typing/`, `17`-pp. note):** `V_4` character pricing (`chiTau`) and forward non-below ceiling (`\|good 4\| = 2`, `good 5 = []`) on `D_4` (`U=(0,0), F=(1,0), T=(0,1), C=(1,1)`), with four **unary, non-`P`-equivariant** partial gates `{IG1, IG2, DG1, DG2}` (each breaking `1` strict pair, image ceiling `3`, `(U, C)` unbreakable, `8` maximal breakers; strictly separate from release 22's binary `P`-equivariant `IG(v,c)/DG(v,c)` gates); universal exponential tower bound `d ≤ 2^k − 1`, explicit `k = 3` **refutation** of the conjectured linear bound `d ≤ 2k − 1` (`d = 6 > 5` on `C_8` and rank-lifted `D_4^4`), and exact sharp mixed-tower descent law `0, 1, 3, 4k − 6` (`k ≥ 3`) over arbitrary transitive relations and arbitrary gate sequences (constructive `W_k` witnesses for all `k ≥ 1`); plus prose join-interpolation proof and `n = 1..5` finite relational replay across six finite nontrivial bounded lattices (`C2, C3, C4, D4, D5, N5`, `\|L\| ≥ 2`) for finite **preorder/quasiorder** invariant counts `\|Inv_n Pol(≤)\| = A000798(n) + 1` (citing `arXiv:2511.00014` Thm. 5.3 / Lem. 5.1) and top-preserving unary extension `\|Inv_n T^+\| = A326878(n) + 1`. **Part II (`c6-exchange-law/`, `20`-pp. note):** static and operational adaptive seal-retraction exchange laws under asynchronous positive arrivals: `C1` (`d ≤ \|neg(f)\|`), `C2` (`r_S = 0 ↔ neg(f) ⊆ S`), strong `C3` (`d ≤ (k + 1) r_S + \|S ∩ neg(f)\|`), product `C3` (`d + 1 ≤ (k + 1)(r_S + 1)`), subset-restricted dual-rail positive DNF biconditional, `n`-bit `NAND` static separation (plus prose adaptive worst-case `K ≥ n` at `R = 0`), and generalized `C4` staircase tightness across all admissible `(k, r_S, s)` (matching the product bound whenever `s = k`); universal operational bound `d + 1 ≤ 2^K (R + 1)` for both preemptible (`IsPreemptibleProtocol`) and single-outstanding-query persistent (`IsValidProtocol`) delayed-arrival protocols, strict persistence separation (`cexPA` at `n = 2`, `cexPB` at `n = 3`, `K = 1, R = 0`), impossibility of strict static product-bound violation for `n ≤ 4` (`d ≤ 2`, vs. tight `n = 4` equality witness and `n = 5` strict violation `K = 2, R = 0, d = 3`), universal tightness via the selector-block parity family `g_{K,R}` at `n_min = 2^{K+1}(R + 1) − 3` for all `K ≥ 1, R ≥ 0`, and global-parity online impossibility negative controls (`n = 5, K = 2, R = 0`). Standalone Lean `v4.35.0` core-only `GateTyping` (`71` theorems) + `C6Exchange` (`55` theorems) = `126` public theorems (`32 []`, `30 [propext]`, `64 [propext, Quot.sound]`, `0` `Classical.choice`, `3/3` elaboration-failing mutants `exit 1`) + pure-stdlib Python `≥ 3.10` `verify_all.py` (`13/13` + `12/12`); `v1.0.1` is a metadata-only `CITATION.cff` scalar-license patch over byte-identical `v1.0.0` code and manuscripts | [10.5281/zenodo.25297058](https://doi.org/10.5281/zenodo.25297058) |
 
 ## How the releases fit together
 
@@ -85,6 +86,7 @@ graph TD
     GB["22. gapb-adaptivity-price (gapB-circuit W50 +2 Hybrid Tier; dual CON loci; CAR-O04 all n>=3)"]
     CW["23. cubic Weyl & dual-rail defect<br/>(qw_lin, FPT, sr = 3 qw_lin, operator bridge, 4-field rank)"]
     OC["24. odd flat clone counting<br/>(bar-beta guards, 4n^2 min, unrestricted census, rank blindness)"]
+    EG["25. exchange-law-and-gate-typing (H4 0,1,3,4k-6 + linear refuted; H5 2^K(R+1) + n_min tight)"]
 
     W1 -->|"Paper II builds on the<br/>resolved-block theorem"| W2
     W1 -->|"scope note discharged"| CT
@@ -137,6 +139,10 @@ graph TD
     OP -->|"bar-beta self-addressing guard +<br/>idempotent-floor absorption"| OC
     CR -->|"k = 1 resolved-face<br/>crown factor 2^(2^(n-1))"| OC
     OA -->|"independent F*Z & 7^q derivation; extends with guard/rank/asymptotics"| OC
+    W1 -->|"D4 knowledge order + V4 symmetries"| EG
+    W2 -->|"dec_k / negation baseline vs unary towers & sealing"| EG
+    CN -->|"V4 pricing character chi_tau"| EG
+    GB -.->|"distinct model: binary P-equivariant vs unary non-equivariant & adaptive sealing"| EG
 ```
 
 The Lean developments are shared where the mathematics is: the coatom
@@ -164,7 +170,13 @@ submodules, `1,381` audited public declarations / `921` theorems, within
 `[propext, Quot.sound]`, zero `Classical.choice`) in release 23, and
 `OddM1AllArity` (`24` submodules, `702` audited public entries / `625`
 public theorems, within `[propext, Quot.sound]`, zero `Classical.choice`)
-in release 24.
+in release 24. Release 25 ships two standalone core-only Lean `v4.35.0`
+libraries in a single repository: `GateTyping` (`2` submodules,
+`39 + 32 = 71` public theorems) and `C6Exchange` (`2` submodules,
+`19 + 36 = 55` public theorems), totaling `126` public theorems (`32 []`,
+`30 [propext]`, `64 [propext, Quot.sound]`, zero `Classical.choice`,
+all `126` logged in the two `verification/axcheck.log` files, plus `3`
+elaboration-failing negative-control mutants exiting `1`).
 
 ## Open problems of the program
 
@@ -197,6 +209,13 @@ Stated precisely in the individual papers; headline items:
   beyond the connected-component framework and the exact `k = 1, n = 3`
   count `9,447,168`, together with full `M_k^n → M_k` closure counts
   beyond `M_1^2` (release 24 §8).
+- stricter linear constants for mixed unary `IG`/`DG` towers under
+  alternation or parity constraints and constructive Lean mechanization
+  of the `Pol(≤)` and `T^+` preorder bijections on all finite nontrivial
+  bounded lattices (release 25 Part I §5.3), together with exact
+  instance-specific `K_min(f, R)` for `R ≥ 1` and lifting the static and
+  adaptive exchange laws from Boolean inputs to asynchronous four-valued
+  dual-rail inputs along `≤_k` (release 25 Part II §5.3).
 
 Settled since first posed: the general fixed-point-free product formula
 — **proved** for every k and n (release 13, extending the k = 1 crown
@@ -261,7 +280,13 @@ and extends release 20 with four additional results: exact
 `R^n → M_k` clone counts (`176`, `1,056`, `9,447,168`), the strict
 weighted upper-half-cube sandwich with parity-dependent `n ≥ 10`
 asymptotics, and all-`n ≥ 2`, all-`k ≥ 1` choice-free rational
-multilinear cut-rank and slice-rank blindness.
+multilinear cut-rank and slice-rank blindness. Release 25 settles the
+sharp unary partial-gate tower descent law (`0, 1, 3, 4k − 6` for
+`k ≥ 3`, refuting `d ≤ 2k − 1` at `k = 3, d = 6` on `C_8` and `D_4^4`)
+and establishes the sharp static and operational adaptive seal-retraction
+exchange law (`d + 1 ≤ 2^K (R + 1)`, exact at `n_min = 2^{K+1}(R + 1) − 3`
+for all `K ≥ 1, R ≥ 0` under query-persistent delayed-arrival protocols,
+strictly separated from preemptible protocols by `cexPA` and `cexPB`).
 
 ## Reproducing
 
