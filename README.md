@@ -55,6 +55,8 @@ Every release in the series follows the same discipline:
 | 20 | [odd-carrier-all-strata-assembly](https://github.com/ycmath/odd-carrier-all-strata-assembly) | Direct all-strata lattice assembly normal form ([v1.0.0](https://github.com/ycmath/odd-carrier-all-strata-assembly/releases/tag/v1.0.0)): constructive canonical bijection O_{k,n} ↔ Spec for all k, n ≥ 1 via 4-constraint covering Spec and 5-case zero-leakage gadgets over W′, with constraint-4 necessity witness at (n, k) = (4, 1) and negative build mutant; exact all-parameter enumeration \|O_{k,n}\| = F(k,n) · Z_{Cover_n}(w) and universal two-branch cover law (n ≥ 3: 1-valued at n = 3, strictly 2-valued iff n ≥ 4) with three distinct k-stabilization thresholds (diffuse factors d_{inact}, d_{act} at k ≥ n − 2 [k ≥ 3 for n = 5]; \|L(n,k)\| and fiber_n(k) = Z_{Cover_n}(w) at k ≥ n − 1 [k ≥ 4 for n = 5]; F(k,n) and \|O_{k,n}\| at k ≥ n [k ≥ 5 for n = 5]), separating at n = 5 into decimal digit counts \|L(5, k≥4)\| = 173, fiber_5(k≥4) = Z_{Cover_5}(w) = 242, F(4,5) = 173 vs F(5,5) = 174, and \|O_{4,5}\| = 415 vs \|O_{5,5}\| = 416, alongside corrected 50-digit \|O_{2,4}\|; corona polynomials for n = 4 (3K_2), n = 5 (20-vertex Petersen corona L_3 ∘ K_1, 17,984 independent sets from 10-vertex KG(5,2)), n = 6 (192 independent sets of KG(6,2)), and 267-term n = 7 reduction (coefficient sum 22,021,982), proving non-integrality D_n(k) ∉ ℤ for all k ≥ 1 at n = 4, 5, 6 unconditionally on Z_{Cover_n}(w) and at n = 7 on dInact7Formula (general n ≥ 8 open, CAR-O03). Lean v4.35.0 core-only OddCarrier (8 modules, 316 public theorems within [propext, Quot.sound], 132 targets audited in axcheck.log) | [10.5281/zenodo.25179276](https://doi.org/10.5281/zenodo.25179276) |
 | 21 | [odd-carrier-cover-ratios](https://github.com/ycmath/odd-carrier-cover-ratios) | Non-integrality of odd flat carrier cover ratios (`CAR-O03`, [v1.0.0](https://github.com/ycmath/odd-carrier-cover-ratios/releases/tag/v1.0.0)): exact non-materialized prime-power folding (`m <= 8`), two-sided shifted-fraction bounds, `(4+5)`-bipartite `KG(9,4)` scalar evaluation mod Pocklington prime `P = 3^{126}+2` closing `D_9(1) not in Z`, `5`-adic `D_9(2)` closure completing all `n = 4..9`, `(10, k >= 3)`, `(11, k >= 5)`, and stabilized `(12, k >= 11)` via 3-prime 62-bit Montgomery NTT; `38` fixed-`k` Proth/Vandermonde shift lines up to `k = 16390`, infinite Zsigmondy `k = 1` primes, Theorem B1 fixed-prime exclusion (`n >= max((p+1)/2, 3)`), complete `5`-adic saturation, and `mod p^2` hyperplane Burnside reduction (earliest single open pair `(10, 1)`; `27`-page monograph + pure-stdlib verifier + zero-crate Rust engines, `10/10` pytest release gates) | [10.5281/zenodo.25221839](https://doi.org/10.5281/zenodo.25221839) |
 | 22 | [gapb-adaptivity-price](https://github.com/ycmath/gapb-adaptivity-price) ([v0.4.0](https://github.com/ycmath/gapb-adaptivity-price/releases/tag/v0.4.0)) | Two-gate adaptivity surcharge and dual resource loci of contradiction on `D_4` and `K_3` (`gapB-circuit` model: binary `P`-equivariant `IG(v,c)`/`DG(v,c)` gates over monotone, `P`-equivariant, extremal wiring `G`): **Hybrid Tier** `W_50` (`n = 3`), `dec_k(W_50) = 1`, `ν_{IG/DG}(W_50) = 3` (`+2` surcharge via Lean `v4.34.0` `TwoGateDAG` reduction + `W50_three_IG_gate_circuit` `M_W50` + pure-stdlib Python `M(6) = 7,828,354 × 4` exhaustive certificate, plus `64/64` single-`τ` formula); dual `CON` (`C`) resource loci in `K_3`: `n = 2` gate inputs (`f_0` `κ_{K_3} = 2` vs `D_4` `1`-gate + `81/81` `ν_pres = κ_{K_3}` `{0:13, 1:40, 2:28}`) and unconditional all `n = m + 3 ≥ 3` postprocessing locus resolving `CAR-O04`/`H-3` via `f_{H3,m}` (`ν_pres = 1`, `C`-free `1`-gate `D_4` circuit with off-graph `C` at `u^* ∈ K_3^{m+4}`, every monotone `1`-gate postprocessor fed by `K_3`-valued monotone gate inputs forced through `C`, `κ_{K_3} = 2`); standalone Lean `v4.34.0` core-only `GapB`: `8` modules, `93` public theorems + `1` `def two_gate_parallel_to_dag` within `[propext, Quot.sound]`, `0` `Classical.choice`, `53` headline targets in `verification/axcheck.log`, `Mut_drop_hbot.lean` negative control | [10.5281/zenodo.25226088](https://doi.org/10.5281/zenodo.25226088) |
+| 23 | [cubic-weyl-dual-rail-defect](https://github.com/ycmath/cubic-weyl-dual-rail-defect) | Cubic Weyl-chart compilation & dual-rail collision-defect sequel to #15–#19 addressing #16 §7 Open Problem 3(a): isotropic linear quadratization width `qw_lin(C)`, mixed `(1,2)` invariants `μ_fix, μ_aff, γ(F)`, deterministic FPT `2^{O((k+1)^3)} poly(h)` & width-1 `{0,1,7}` dichotomy, exact tripartite slice rank `sr(T_C) = 3 qw_lin(C)`, `7^m` rigid optimal kernels for `m` disjoint CCZs, `q = 4` non-power-of-two cut rank `3` / sandwich `9`, compiled-translation operator bridge `Δ_min = N(‖K_W‖₁ − ‖W‖₁)`, exact parallel-coset minimum `2^k (3/2)^{max(2m−k, 0)}` & unrestricted adaptive `D_2` minimum `9`, projective `T_{add2}` bipolar global minimum `3.97685008` (`7,159/1,800 < 4`) & `Y_{1/2}` checkpoint `15/4`, elementary 4-field rank theorem `p^2 > 2p−2 > (3p−1)/2 > p`, exact `p = 3` defect `16`, and certified `p = 5, 7` intervals (AI-collaborative; Lean v4.35.0 `CubicWeyl`: 1,381 audited public decls / 921 theorems, `[propext, Quot.sound]`, zero `Classical.choice`; `v1.0.1` archive carries pre-sync label "Companion Release 20") | [10.5281/zenodo.25265366](https://doi.org/10.5281/zenodo.25265366) |
+| 24 | [odd-flat-clone-counting](https://github.com/ycmath/odd-flat-clone-counting) | All-`k`, all-`n` odd flat-carrier routing classification & exact clone counting via a distinct `#19` `β̄`-extended guard construction, independently deriving the `#20` all-`k, n` census `#G_{n,k} = F_{n,k} Z_{n,k}` (incl. `19,440` at `(1,3)`), weighted independence polynomial, covering-free product biconditional (with converse), and `(2k+1)^q` (`7^q` at `k = 3`), **plus four extensions beyond `#20`**: (i) compact `O(n + r^2)` cyclic guard & exact leaf optimum `L(t) ≥ max(n, 4r^2)` (`4n^2` for `k ≥ n ≥ 2`); (ii) exact unrestricted `R^n → M_k` clone counts (`176` at `(1,2)`, `1,056` at `(2,2)`, `9,447,168` at `(1,3)`); (iii) strict weighted upper-half-cube sandwich, parity-dependent asymptotics, and `n ≥ 10` discrete convergence; and (iv) all-`n ≥ 2`, all-`k ≥ 1` multilinear cut-rank & slice-rank blindness (`sr ∈ {2, 3}`) over a choice-free rational field (AI-collaborative; Lean v4.35.0 `OddM1AllArity`: 702 audited public entries / 625 public theorems, `[propext, Quot.sound]`, zero `Classical.choice`; `v1.0.1` archive carries pre-sync label "Companion Release 21") | [10.5281/zenodo.25265560](https://doi.org/10.5281/zenodo.25265560) |
 
 ## How the releases fit together
 
@@ -81,6 +83,8 @@ graph TD
     OA["20. odd carrier all-strata assembly (direct normal form all k, n; exact F·Z counting; n=4..7 non-integrality)"]
     CR21["21. odd-carrier-cover-ratios (CAR-O03: n=4..9 all k; n=10 k>=3; n=11 k>=5; n=12 k>=11; 38 shift lines)"]
     GB["22. gapb-adaptivity-price (gapB-circuit W50 +2 Hybrid Tier; dual CON loci; CAR-O04 all n>=3)"]
+    CW["23. cubic Weyl & dual-rail defect<br/>(qw_lin, FPT, sr = 3 qw_lin, operator bridge, 4-field rank)"]
+    OC["24. odd flat clone counting<br/>(bar-beta guards, 4n^2 min, unrestricted census, rank blindness)"]
 
     W1 -->|"Paper II builds on the<br/>resolved-block theorem"| W2
     W1 -->|"scope note discharged"| CT
@@ -120,6 +124,19 @@ graph TD
     OA -->|"closes (9,1), (9,2), (10,k>=3), (11,k>=5), (12,k>=11) and Proth shift lines"| CR21
     W1 -->|"D4/K3 knowledge order + T0 floor"| GB
     W2 -->|"dec_k baseline vs adaptive IG/DG surcharge"| GB
+    WB -->|"sect. 7 open prob 3a:<br/>cubic width + FPT + coset mass"| CW
+    WC -->|"flat Weyl cocycle +<br/>EDROH rail normalization"| CW
+    MS -->|"two-seam witnesses +<br/>constructive F_2 RREF"| CW
+    ET -->|"signed collision mass +<br/>hierarchical rail framing"| CW
+    OP -->|"binary vs. odd-prime<br/>convolution + rail defect"| CW
+    W2 -->|"dual-rail negation +<br/>signed cancellation"| CW
+    RF -->|"rail-swap involution J"| CW
+    OH -->|"covering one-hot law +<br/>guard-based assembly"| OC
+    FC -->|"per-signature theory +<br/>equal even fibers Z_{n,k}"| OC
+    OF -->|"k >= 3 ternary 103,275<br/>all-arity census"| OC
+    OP -->|"bar-beta self-addressing guard +<br/>idempotent-floor absorption"| OC
+    CR -->|"k = 1 resolved-face<br/>crown factor 2^(2^(n-1))"| OC
+    OA -->|"independent F*Z & 7^q derivation; extends with guard/rank/asymptotics"| OC
 ```
 
 The Lean developments are shared where the mathematics is: the coatom
@@ -141,7 +158,13 @@ constraint-4 removal negative mutant). Release 22 ships a standalone Lean
 headline entries in `verification/axcheck.log`, and the
 `Mut_drop_hbot.lean` negative control), with the `W_50` lower bound at
 Hybrid Tier combining the Lean DAG reduction with a pure-stdlib Python
-`7,828,354 × 4` exhaustive certificate.
+`7,828,354 × 4` exhaustive certificate. Releases 23 and 24 each ship
+standalone core-only Lean `v4.35.0` libraries: `CubicWeyl` (`24`
+submodules, `1,381` audited public declarations / `921` theorems, within
+`[propext, Quot.sound]`, zero `Classical.choice`) in release 23, and
+`OddM1AllArity` (`24` submodules, `702` audited public entries / `625`
+public theorems, within `[propext, Quot.sound]`, zero `Classical.choice`)
+in release 24.
 
 ## Open problems of the program
 
@@ -158,14 +181,22 @@ Stated precisely in the individual papers; headline items:
 - constructive kernel-level reduction of residual corona polynomials at
   `n ≥ 7` without subset enumeration (completing the semantic bridge
   from graph `Z_{Cover_n}(w)` to `dInact7Formula` and higher arities);
-- structural subclasses of degree-3 circuits with intermediate Hadamard
-  gates admitting bounded quadratization width inside the `#P`-hard
-  multi-path regime (release 16 §7 Open Problem 3a; release 18 §7).
 - whether the `D_4` adaptivity surcharge `ν_{IG/DG}(f) - dec_k(f)` grows
   unboundedly with arity `n`, general-`n` criteria for `ν_{IG/DG} ≤ 2`,
   characterizing `κ_{K_3}(f) - ν_pres(f)` for `n ≥ 3` and `ν_pres ≥ 2`,
   and internalizing the `7,828,354 × 4` `W_50` certificate inside Lean
-  (release 22 §5 OP1–OP2).
+  (release 22 §5 OP1–OP2);
+- unrestricted adaptive affine quadratic partition cost for `m` disjoint
+  cubic gates `D_m` at `m ≥ 3` (release 23 settles `m = 2` at `9 = 3^2`
+  and all minimum-cardinality `2^m`-cell partitions), improved
+  parameterized width recognition below `2^{O((k+1)^3)} poly(h)` and
+  circuit-equivalence width minimization, exact closed-form real
+  collision defect `Δ_{min, ℝ}(p)` for odd primes `p ≥ 5`, and
+  intermediate-rank `T_{⊕, q}` tradeoffs for `q ≥ 2` (release 23 §11);
+- unrestricted `R^n → M_k` clone totals for `k ≥ 2, n ≥ 3` and `n ≥ 4`
+  beyond the connected-component framework and the exact `k = 1, n = 3`
+  count `9,447,168`, together with full `M_k^n → M_k` closure counts
+  beyond `M_1^2` (release 24 §8).
 
 Settled since first posed: the general fixed-point-free product formula
 — **proved** for every k and n (release 13, extending the k = 1 crown
@@ -209,7 +240,28 @@ the `W_50` `+2` adaptivity surcharge (`dec_k(W_50) = 1 < 3 =
 ν_{IG/DG}(W_50)`, Hybrid Tier) together with the unconditional
 all-`n ≥ 3` resolution of `CAR-O04` (`H-3`) establishing `CON` as an
 independent postprocessing resource in `K_3` (`ν_pres = 1 < 2 =
-κ_{K_3}` vs. `n = 2` equality `ν_pres = κ_{K_3}`) (release 22).
+κ_{K_3}` vs. `n = 2` equality `ν_pres = κ_{K_3}`) (release 22);
+release 16 §7 Open Problem 3a (structural subclasses of degree-3
+circuits with intermediate Hadamard gates admitting bounded
+quadratization width inside the `#P`-hard regime) — **settled** via
+isotropic linear quadratization width `qw_lin(C)`, mixed `(1,2)`
+invariants `μ_fix, μ_aff, γ(F)`, deterministic
+`2^{O((k+1)^3)} poly(h)` FPT compression and width-1 `{0,1,7}`
+dichotomy, exact tripartite slice rank `sr(T_C) = 3 qw_lin(C)`, `7^m`
+rigid optimal kernels, `q = 4` non-power-of-two cut rank `3` / sandwich
+`9`, the compiled-translation operator-defect bridge
+`Δ_min = N(‖K_W‖₁ − ‖W‖₁)`, optimal parallel/adaptive coset masses
+(`D_2` minimum `9`), exact `T_{add2}` bipolar optimum `3.97685008`, and
+the elementary 4-field rank theorem + `p = 3` defect `16` (release 23).
+In parallel on odd flat carriers, release 24 independently derives
+release 20's all-`k, n` census `#G_{n,k} = F_{n,k} Z_{n,k}`, covering-free
+product, and `(2k+1)^q` (`7^q`) counts via `#19` `β̄`-extended guards,
+and extends release 20 with four additional results: exact
+`Θ(n + r^2)` / `4n^2` cyclic-guard leaf complexity, unrestricted
+`R^n → M_k` clone counts (`176`, `1,056`, `9,447,168`), the strict
+weighted upper-half-cube sandwich with parity-dependent `n ≥ 10`
+asymptotics, and all-`n ≥ 2`, all-`k ≥ 1` choice-free rational
+multilinear cut-rank and slice-rank blindness.
 
 ## Reproducing
 
